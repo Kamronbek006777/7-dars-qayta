@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+
+
+    <style>
+        .for_name{
+            width: 500px;
+            padding: 10px 5px 15px 20px;
+            font-size: 14pt;
+            border-radius: 10px;
+        }
+    </style>
+
+</head>
+<body>
+
+<form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+
+    {{ form.as_p }}
+
+    <button type="submit">
+        {% if '/create-book/' in request.path %}
+            Save
+        {% else %}
+            Update    
+        {% endif %}    
+    </button>
+
+</form>
+
+</body>
+</html>

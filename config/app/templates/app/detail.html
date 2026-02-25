@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Information</title>
+</head>
+<body>
+      <img src="{{ services.image.url }} " width="300px" height="100px">
+    <h1> News Information </h1>
+    <ul>
+        <li>
+            {{services.name}}
+        </li>
+        <li>
+            {{ services.content }}
+        </li>
+        <li>
+            {{ services.category.name }}
+        </li>
+        <li> {{ services.mechanic.full_name }}</li>
+    </ul>
+
+</body>
+</html>
